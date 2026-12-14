@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://media1.tenor.com/m/_REcgbScjmgAAAAC/l.gif" width="100%" height="198" alt="Dabi Anime Banner"/>
+<img src="https://media1.tenor.com/m/_REcgbScjmgAAAAC/l.gif"  heigh="500px" width="100%" height="198" alt="Dabi Anime Banner"/>
 
 </div>
 
