@@ -28,12 +28,11 @@
 </p>
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=maverick732&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=maverick732&theme=tokyonight&hide_border=true&starting_year=2005" />
 </p>
+
+ <p align="center">  
+<img src="https://github-readme-stats-inky-tau-65.vercel.app/api/top-langs/?username=maverick732&layout=compact&theme=tokyonight&hide_border=true&count_private=true" />  
 
  Development Environment
 
