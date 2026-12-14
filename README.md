@@ -14,8 +14,8 @@ Hey, I'm Maverick
 </h3>
 </div>
 <ul>
-  <li>• Currently working on personal projects.</li>
-  <li>• Always learning and improving my programming skills.</li>
+  <li>Currently working on personal projects.</li>
+  <li>Always learning and improving my programming skills.</li>
    <li>More on GitHub than anywhere else.</li>
 </ul>
 
