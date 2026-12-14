@@ -34,22 +34,6 @@ Development Environment
 <img src="https://skillicons.dev/icons?i=vscode,git,github,linux&theme=dark" />
 </p>
 
-Featured Projects
-
-<p align="center">
-<a href="https://github.com/maverick732/YOUR_REPOSITORY_1">
-<img src="https://github-readme-stats-inky-tau-65.vercel.app/api/pin/?username=maverick732&repo=YOUR_REPOSITORY_1&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/maverick732/YOUR_REPOSITORY_2">
-<img src="https://github-readme-stats-inky-tau-65.vercel.app/api/pin/?username=maverick732&repo=YOUR_REPOSITORY_2&theme=tokyonight&hide_border=true" />
-</a>
-</p>
-
-Contribution Activity
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=maverick732&theme=tokyo-night&hide_border=true" width="100%" />
-</p>
 
 Contacts
 
