@@ -24,7 +24,7 @@
  GitHub Statistics
 
 <p align="center">
-<img src="https://github-readme-stats-inky-tau-65.vercel.app/api?username=maverick732&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats-inky-tau-65.vercel.app/api?username=maverick732&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
 </p>
 
 <p align="center">
