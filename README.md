@@ -4,17 +4,26 @@
 
 </div>
 
+<div align="center">
+
 Hey, I'm Maverick 👋
-💻 Developer •
+
+💻 Developer • 🚀 Tech Enthusiast
+
+</div>
+
+👨‍💻 About Me
 🔭 Currently working on personal projects.
+🌱 Always learning and improving my programming skills.
+💡 Interested in web development and software engineering.
 ⚡ More on GitHub than anywhere else.
-Tools and Experience
+🛠️ Tools and Experience
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=html,css,js,scss,php,java,react,mysql,git,github&theme=dark" />
 </p>
 
-GitHub Statistics
+📊 GitHub Statistics
 
 <p align="center">
 <img src="https://github-readme-stats-inky-tau-65.vercel.app/api?username=maverick732&show_icons=true&theme=tokyonight&hide_border=true" />
@@ -28,14 +37,13 @@ GitHub Statistics
 <img src="https://github-readme-stats-inky-tau-65.vercel.app/api/top-langs/?username=maverick732&layout=compact&theme=tokyonight&hide_border=true&count_private=true" />
 </p>
 
-Development Environment
+💻 Development Environment
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=vscode,git,github,linux&theme=dark" />
 </p>
 
-
-Contacts
+📬 Contacts
 
 <p align="center">
 <a href="https://github.com/maverick732">
