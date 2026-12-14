@@ -5,19 +5,19 @@
 </div>
 
 <div align="center">
-
+<h1>
 Hey, I'm Maverick 
-
+</h1>
+ <h3>
 • Developer 
 • Tech Enthusiast
-
+</h3>
 </div>
-
-About Me
-• Currently working on personal projects.
-• Always learning and improving my programming skills.
-• Interested in web development and software engineering.
-• More on GitHub than anywhere else.
+<ul>
+  <li>• Currently working on personal projects.</li>
+  <li>• Always learning and improving my programming skills.</li>
+   <li>More on GitHub than anywhere else.</li>
+</ul>
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=html,css,js,scss,php,java,react,mysql,git,github&theme=dark" />
