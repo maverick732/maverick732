@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="YOUR_BANNER_IMAGE_URL" width="100%" alt="Anime Banner"/>
+<img src="https://media1.tenor.com/m/7VYSUroCymMAAAAC/dabi-boku-no-hero-academia.gif" width="100%" alt="Anime Banner"/>
 
 Hey, I'm Maverick 👋
 You have no enemies.
@@ -33,15 +33,15 @@ You have no enemies.
 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats-inky-tau-65.vercel.app/api?username=maverick732&show_icons=true&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats-inky-tau-65.vercel.app/api?username=maverick732&show_icons=true&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=maverick732&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=maverick732&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats-inky-tau-65.vercel.app/api/top-langs/?username=maverick732&layout=compact&theme=tokyonight&hide_border=true&count_private=true" />
+<img src="https://github-readme-stats-inky-tau-65.vercel.app/api/top-langs/?username=maverick732&layout=compact&theme=tokyonight&hide_border=true&count_private=true" />
 </p>
 
 💻 Development Environment
@@ -54,17 +54,17 @@ You have no enemies.
 
 <p align="center">
 <a href="https://www.codewars.com/">
-<img src="https://www.codewars.com/users/YOUR_CODEWARS_USERNAME/badges/large" />
+<img src="https://www.codewars.com/users/YOUR_CODEWARS_USERNAME/badges/large" alt="Codewars Badge" />
 </a>
 </p>
 
 📌 Featured Projects
 
 <p align="center">
-<a href="https://github.com/maverick732">
+<a href="https://github.com/maverick732/YOUR_REPOSITORY_1">
 <img src="https://github-readme-stats-inky-tau-65.vercel.app/api/pin/?username=maverick732&repo=YOUR_REPOSITORY_1&theme=tokyonight&hide_border=true" />
 </a>
-<a href="https://github.com/maverick732">
+<a href="https://github.com/maverick732/YOUR_REPOSITORY_2">
 <img src="https://github-readme-stats-inky-tau-65.vercel.app/api/pin/?username=maverick732&repo=YOUR_REPOSITORY_2&theme=tokyonight&hide_border=true" />
 </a>
 </p>
