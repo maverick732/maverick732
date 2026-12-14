@@ -5,13 +5,11 @@
 </div>
 
 <div align="center">
-<h1>
-Hey, I'm Maverick 
-</h1>
- <h3>
+
+ <h1>
 • Developer 
 • Tech Enthusiast
-</h3>
+</h1>
 </div>
 <ul>
   <li>Currently working on personal projects.</li>
