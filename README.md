@@ -5,11 +5,8 @@
 </div>
 
 Hey, I'm Maverick 👋
-💻 Developer • 🚀 Tech Enthusiast • 🎮 Lifelong Learner
+💻 Developer •
 🔭 Currently working on personal projects.
-🌱 Always learning and improving my programming skills.
-💡 Interested in web development and software engineering.
-🎯 Building projects and exploring new technologies.
 ⚡ More on GitHub than anywhere else.
 Tools and Experience
 
@@ -35,14 +32,6 @@ Development Environment
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=vscode,git,github,linux&theme=dark" />
-</p>
-
-Coding Achievements
-
-<p align="center">
-<a href="https://www.codewars.com/">
-<img src="https://www.codewars.com/users/YOUR_CODEWARS_USERNAME/badges/large" alt="Codewars Badge" />
-</a>
 </p>
 
 Featured Projects
