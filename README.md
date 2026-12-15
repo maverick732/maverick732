@@ -28,7 +28,7 @@
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=maverick732&theme=tokyonight&hide_border=true&timezone=Asia%2FManila" />
+  <img src="./profile/streak.svg" alt="GitHub Streak Stats" />
 </p>
 
  <p align="center">  
