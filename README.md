@@ -28,7 +28,7 @@
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=maverick732&theme=tokyonight&hide_border=true&starting_year=2005" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=maverick732&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" />
 </p>
 
  <p align="center">  
