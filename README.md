@@ -18,7 +18,7 @@
 </ul>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,scss,php,java,react,mysql,git,github&theme=dark" />
+ <img src="https://skillicons.dev/icons?i=html,css,js,ts,scss,php,python,java,react,mysql,git,github&theme=dark" />
 </p>
 
  GitHub Statistics
@@ -37,14 +37,20 @@
  Development Environment
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=vscode,git,github,linux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=vscode,neovim,idea,git,github,linux&theme=dark" />
 </p>
 
- Contacts
+Contacts
 
 <p align="center">
 <a href="https://github.com/maverick732">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.facebook.com/maverick.dionisioll">
+<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/maverick-dionisio-b2a444380/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 </p>
 
