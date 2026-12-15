@@ -28,7 +28,7 @@
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=maverick732&theme=tokyonight&hide_border=true&cache_seconds=86400" />
+  <img src="https://streak-stats.demolab.com?user=maverick732&theme=tokyonight&hide_border=true&timezone=Asia%2FManila" />
 </p>
 
  <p align="center">  
