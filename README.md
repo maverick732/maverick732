@@ -31,8 +31,6 @@
   <img src="./profile/streak.svg" alt="GitHub Streak Stats" />
 </p>
 
- <p align="center">  
-<img src="https://github-readme-stats-inky-tau-65.vercel.app/api/top-langs/?username=maverick732&layout=compact&theme=tokyonight&hide_border=true&count_private=true" />  
 
  Development Environment
 
